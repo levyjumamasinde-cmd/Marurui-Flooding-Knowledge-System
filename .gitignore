@@ -1,0 +1,12 @@
+# Temporary files
+*.tmp
+*.bak
+*.swp
+
+# Operating system files
+Thumbs.db
+.DS_Store
+desktop.ini
+
+# Editor settings (optional)
+.vscode/
